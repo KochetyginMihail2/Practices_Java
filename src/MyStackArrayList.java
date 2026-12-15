@@ -20,17 +20,13 @@ public class MyStackArrayList extends ArrayList<Object> {
 
     // Возвращает последний элемент стека
     public Object peek() {
-        if (isEmpty()) {
-            return null;
-        }
+        if (isEmpty()) return null;
         return get(size() - 1);
     }
 
     // Возвращает и удаляет последний элемент стека
     public Object pop() {
-        if (isEmpty()) {
-            return null;
-        }
+        if (isEmpty()) return null;
         return remove(size() - 1);
     }
 

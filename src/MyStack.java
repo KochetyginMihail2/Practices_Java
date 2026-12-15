@@ -20,17 +20,13 @@ public class MyStack {
 
     // Возвращает последний элемент стека
     public Object peek() {
-        if (isEmpty()) {
-            return null;
-        }
+        if (isEmpty()) return null;
         return list.get(list.size() - 1);
     }
 
     // Возвращает и удаляет последний элемент стека
     public Object pop() {
-        if (isEmpty()) {
-            return null;
-        }
+        if (isEmpty()) return null;
         return list.remove(list.size() - 1);
     }
 
